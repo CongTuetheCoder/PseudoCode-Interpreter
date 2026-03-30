@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>IGCSE Pseudocode Interpreter</title>
+		<link rel="stylesheet" href="styles.css" />
+		<!-- Font Awesome CDN -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+		/>
+	</head>
+	<body>
+		<header>
+			<h1>IGCSE Pseudocode Interpreter</h1>
+			<p>
+				Type pseudocode on the left, run it, and see output on the
+				right.
+			</p>
+		</header>
+
+		<main class="container">
+			<section class="editor">
+				<div class="toolbar">
+					<button type="button" id="runBtn">
+						<i class="fa-solid fa-play"></i> Run
+					</button>
+					<button type="button" id="stepBtn">
+						<i class="fa-solid fa-step-forward"></i> Step
+					</button>
+					<button type="button" id="stopBtn">
+						<i class="fa-solid fa-stop"></i> Stop
+					</button>
+					<button type="button" id="sampleBtn">
+						<i class="fa-solid fa-file-import"></i> Load Sample
+					</button>
+					<button type="button" id="clearBtn">
+						<i class="fa-solid fa-eraser"></i> Clear
+					</button>
+				</div>
+				<div class="editor-wrapper">
+					<div id="line-numbers">1</div>
+					<textarea
+						title="Code"
+						id="code"
+						spellcheck="false"
+					></textarea>
+				</div>
+			</section>
+
+			<section class="output">
+				<h2>Console Output</h2>
+				<pre id="console" class="console"></pre>
+				<h3>Errors</h3>
+				<pre id="errors" class="errors"></pre>
+			</section>
+		</main>
+
+		<script src="interpreter.js" type="module"></script>
+		<script src="lineNumbers.js" type="module"></script>
+	</body>
+</html>
